@@ -18,7 +18,7 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 
 You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
-## Getting Started
+## Tools Used
 
 ```bash
 npm install babel-plugin-react-compiler@latest
@@ -32,5 +32,9 @@ bun dev
 https://jsmastery.com/video-kit/93f20ce7-ace5-4a74-997d-3f8262f3e0a3
 # or
 https://github.com/adrianhajdin/dev-events-nextjs16-crash-course
+# or
+https://httpie.io/
+#or
+cloudinary.com
 
 ```
