@@ -1,8 +1,7 @@
-import EventCard from "@/components/EventCard";
+import EventPageCard from "@/components/EventPageCard";
 import ExploreBtn from "@/components/ExploreBtn";
-import { EVENTS } from "@/lib/constants";
 
-export default function Home() {
+const Page = async () => {
   return (
     <section>
       <h1 className="text-center">
@@ -14,16 +13,8 @@ export default function Home() {
 
       <ExploreBtn />
 
-      <div className="mt-20 space-y-7">
-        <h3>Featured Events</h3>
-        <ul className="events">
-          {EVENTS.map((event) => (
-            <li key={event.slug} className="event-card">
-              <EventCard {...event} />
-            </li>
-          ))}
-        </ul>
-      </div>
+      <EventPageCard />
     </section>
   );
-}
+};
+export default Page;

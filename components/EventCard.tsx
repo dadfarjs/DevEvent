@@ -13,6 +13,7 @@ interface Props {
 }
 
 const EventCard = ({ title, image, slug, location, date, time }: Props) => {
+  console.log("Rendering EventCard with image:", { image }); // Log the props for debugging
   return (
     <Link href={"/events/" + slug} id="event-card">
       <Image
