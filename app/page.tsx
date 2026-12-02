@@ -1,5 +1,6 @@
 import EventPageCard from "@/components/EventPageCard";
 import ExploreBtn from "@/components/ExploreBtn";
+import { Suspense } from "react";
 
 const Page = async () => {
   return (
@@ -13,7 +14,9 @@ const Page = async () => {
 
       <ExploreBtn />
 
-      <EventPageCard />
+      <Suspense fallback={<div>Loading...</div>}>
+        <EventPageCard />
+      </Suspense>
     </section>
   );
 };
