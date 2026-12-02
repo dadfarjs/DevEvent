@@ -1,5 +1,6 @@
 import Event from "@/database/event.model";
 import connectDB from "@/lib/mongoDB";
+import { createEvent } from "@/services/event.service";
 
 export const resolvers = {
   Query: {
@@ -12,13 +13,22 @@ export const resolvers = {
       await connectDB();
       return Event.findOne({ slug: args.slug }).lean();
     },
+
+    eventById: async (_: unknown, args: { id: string }) => {
+      await connectDB();
+      return Event.findById(args.id).lean();
+    },
   },
 
   Mutation: {
-    createEvent: async (_: unknown, args: { title: string; slug: string }) => {
-      await connectDB();
-
-      return Event.create(args);
+    createEvent: async (
+      _: unknown,
+      { input }: { input: Record<string, unknown> & { imageUrl: string } },
+    ) => {
+      return createEvent({
+        data: input,
+        imageUrl: input.imageUrl,
+      });
     },
 
     updateEvent: async (
