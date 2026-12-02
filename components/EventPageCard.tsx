@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import EventCard from "./EventCard";
 import { IEvent } from "@/database/event.model";
 
@@ -10,15 +11,17 @@ const EventPageCard = async () => {
     <div className="mt-20 space-y-7">
       <h3>Featured Events</h3>
       <ul className="events">
-        {events && events.length > 0 ? (
-          events.map((event: IEvent) => (
-            <li key={event.slug} className="event-card">
-              <EventCard {...event} />
-            </li>
-          ))
-        ) : (
-          <p className="text-center">No events available.</p>
-        )}
+        <Suspense fallback={<div>Loading...</div>}>
+          {events && events.length > 0 ? (
+            events.map((event: IEvent) => (
+              <li key={event.slug} className="event-card">
+                <EventCard {...event} />
+              </li>
+            ))
+          ) : (
+            <p className="text-center">No events available.</p>
+          )}
+        </Suspense>
       </ul>
     </div>
   );
