@@ -36,7 +36,6 @@ export const resolvers = {
       args: { id: string; title: string; description?: string; tags: string[] },
     ) => {
       await connectDB();
-
       const { id, ...rest } = args;
       return Event.findByIdAndUpdate(args.id, rest, {
         new: true,

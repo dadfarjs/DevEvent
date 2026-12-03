@@ -19,7 +19,13 @@ const EventDetailItem = ({
   label: string;
 }) => (
   <div className="flex-row-gap-2 items-center">
-    <Image src={icon} alt={alt} width={17} height={17} />
+    <Image
+      src={icon}
+      alt={alt}
+      width={17}
+      height={17}
+      className="w-auto h-auto"
+    />
     <p>{label}</p>
   </div>
 );
@@ -48,6 +54,7 @@ const EventTags = ({ tags }: { tags: string[] }) => (
 const EventDetails = async ({ params }: { params: Promise<string> }) => {
   "use cache";
   cacheLife("hours");
+
   const slug = await params;
 
   let event;
@@ -109,7 +116,7 @@ const EventDetails = async ({ params }: { params: Promise<string> }) => {
             alt="Event Banner"
             width={800}
             height={800}
-            className="banner"
+            className="banner w-auto h-auto"
           />
 
           <section className="flex-col-gap-2">

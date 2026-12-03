@@ -52,16 +52,14 @@ export const typeDefs = gql`
     updatedAt: String!
   }
 
-  input UpdateEventInput {
-    id: ID!
-    title: String!
-    description: String
-    tags: [String]
-  }
-
   type Mutation {
     createEvent(input: CreateEventInput!): Event!
-    updateEvent(input: UpdateEventInput!): Event
+    updateEvent(
+      id: ID!
+      title: String
+      description: String
+      tags: [String]
+    ): Event!
     deleteEvent(id: ID!): Boolean!
   }
 `;
