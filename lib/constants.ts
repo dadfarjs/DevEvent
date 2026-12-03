@@ -1,59 +1,69 @@
 export type EventItem = {
-  title: string;
   image: string;
+  title: string;
   slug: string;
   location: string;
-  date: string; // e.g., "2023-09-15"
-  time: string; // e.g., "10:00 AM - 6:00 PM"
+  date: string; // e.g., "2025-11-07"
+  time: string; // e.g., "09:00 AM"
 };
 
-export const EVENTS: EventItem[] = [
+export const events: EventItem[] = [
   {
     image: "/images/event1.png",
-    title: "Hackathon 2023",
-    slug: "hackathon-2023",
-    location: "New York, NY",
-    date: "2023-09-15",
-    time: "10:00 AM - 6:00 PM",
+    title: "React Summit US 2025",
+    slug: "react-summit-us-2025",
+    location: "San Francisco, CA, USA",
+    date: "2025-11-07",
+    time: "09:00 AM",
   },
   {
-    title: "Tech Meetup",
     image: "/images/event2.png",
-    slug: "tech-meetup",
-    location: "San Francisco, CA",
-    date: "2023-10-20",
-    time: "6:00 PM - 9:00 PM",
+    title: "KubeCon + CloudNativeCon Europe 2026",
+    slug: "kubecon-cloudnativecon-eu-2026",
+    location: "Vienna, Austria",
+    date: "2026-03-18",
+    time: "10:00 AM",
   },
   {
-    title: "Developer Conference",
     image: "/images/event3.png",
-    slug: "developer-conference",
-    location: "Los Angeles, CA",
-    date: "2023-11-05",
-    time: "9:00 AM - 5:00 PM",
+    title: "AWS re:Invent 2025",
+    slug: "aws-reinvent-2025",
+    location: "Las Vegas, NV, USA",
+    date: "2025-12-01",
+    time: "08:30 AM",
   },
   {
-    title: "Default Event",
     image: "/images/event4.png",
-    slug: "default-event",
-    location: "Chicago, IL",
-    date: "2023-11-20",
-    time: "2:00 PM - 8:00 PM",
+    title: "Next.js Conf 2025",
+    slug: "nextjs-conf-2025",
+    location: "Los Angeles, CA, USA (Hybrid)",
+    date: "2025-11-12",
+    time: "09:30 AM",
   },
   {
-    title: "Another Event",
     image: "/images/event5.png",
-    slug: "another-event",
-    location: "Boston, MA",
-    date: "2023-12-01",
-    time: "1:00 PM - 5:00 PM",
+    title: "Google Cloud Next 2026",
+    slug: "google-cloud-next-2026",
+    location: "San Jose, CA, USA",
+    date: "2026-04-07",
+    time: "09:00 AM",
   },
   {
-    title: "Yet Another Event",
     image: "/images/event6.png",
-    slug: "yet-another-event",
-    location: "Seattle, WA",
-    date: "2023-12-15",
-    time: "10:00 AM - 4:00 PM",
+    title: "ETHGlobal Hackathon: Paris 2026",
+    slug: "ethglobal-paris-2026",
+    location: "Paris, France",
+    date: "2026-07-10",
+    time: "10:00 AM",
+  },
+  {
+    image: "/images/events-full.png",
+    title: "Open Source Summit North America 2026",
+    slug: "oss-na-2026",
+    location: "Vancouver, Canada",
+    date: "2026-06-22",
+    time: "09:00 AM",
   },
 ];
+
+export default events;
